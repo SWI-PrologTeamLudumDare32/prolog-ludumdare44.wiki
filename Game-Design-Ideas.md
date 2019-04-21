@@ -33,6 +33,10 @@ Boney - CHR to figure out if someone is properly dressed.
 =====
 Cluedo.
 
+========
+
+suburban brawl - a game from the experimentalgameplay project that involves drawing copies of houses that appear
+on screen, rapidly.  lots of reasoning, this line ends near this line, this line is vaguely vertical.
 
 =======
 [Friday 19 April 2019] [6:36:05 PM PDT] <aindilis> we want to make it so we use logical queries to populate the world, and make deductions similar to prolog, but utilizing the RCyc KB
