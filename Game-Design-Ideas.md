@@ -125,6 +125,11 @@
     [Saturday 20 April 2019] [3:05:07 PM PDT] <tjis> to be eaten by anteaters?
     [Saturday 20 April 2019] [3:05:42 PM PDT] <alanbaljeu> otherwise you'd have to say "Poor Anteater. He's hungry."
     
+[19:34] <prologrules> @prolog-rules
+[19:35] <anniepoo> hey, scribblenauts riff - a RTS type game where you draw stuff and it gets recognized - like you draw a goat, you get a goat. and somehow the goat's useful in the world
+[19:35] <anniepoo> or just moves around
+
+
     ========
 
     <prologrules> What is the Large Knowledge Collider?
