@@ -124,3 +124,16 @@
     [Saturday 20 April 2019] [3:04:53 PM PDT] <alanbaljeu> it's their job!
     [Saturday 20 April 2019] [3:05:07 PM PDT] <tjis> to be eaten by anteaters?
     [Saturday 20 April 2019] [3:05:42 PM PDT] <alanbaljeu> otherwise you'd have to say "Poor Anteater. He's hungry."
+    
+    ========
+
+    <prologrules> What is the Large Knowledge Collider?
+    <anniepoo> http://larkc.org/
+    <prologrules> ty
+    <prologrules> Idk if you already have ideas for a LarKC based game
+    <prologrules> but I imagine it could power a game like "Where in the world is Carmen Sandiego?"
+    <anniepoo> I vaguely remember it's a kids show - gathered facts about where Carmen Sandiego was and figured it our?
+    <prologrules> yes the kids game was that the kids would try to find Carmen Sandiego. A simple form is that Carmen Sandiego is in Place Z, the kids are given clue X, they use common knowledge of Y so that X + Y => Z
+    <prologrules> in the full game when they get to place Z, instead of Carmen Sandiego there would be another clue, and they would repeat this process a few times until instead of a clue they actually caught up with Carmen Sandiego
+    <anniepoo> ok, so carmen sandiego is in a yurt, and we know yurts are in Mongolia
+    <prologrules> anniepoo: exactly
