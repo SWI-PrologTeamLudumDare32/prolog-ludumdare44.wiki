@@ -1,3 +1,5 @@
+
+````
 :41] <aindilis> well Ig uess tey could read the backlog
 [17:41] <aindilis> so here's the deal larkc is just like predicate logic
 [17:42] <aindilis> it's like polish notation predicates like prolog
@@ -19,3 +21,4 @@
 [17:44] <aindilis> but you can look that up by querying (from a Cyc repl)
 [17:44] <aindilis> (comment #$genlMt)
 [17:44] <anniepoo> lol - yeah, we do speak diff languages - we're a bunch of academic leaning programmers who work with Prolog.
+````
